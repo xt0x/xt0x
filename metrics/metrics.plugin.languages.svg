@@ -21,16 +21,22 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="178.78435160560016" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="178.78435160560016" y="0" width="171.39678232778303" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="350.1811339333832" y="0" width="31.902157312586226" height="8" fill="#844FBA"/>
-                    <rect mask="url(#languages-bar)" x="382.0832912459694" y="0" width="26.50810768961844" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="408.59139893558785" y="0" width="16.682963297197677" height="8" fill="#AA6746"/>
-                    <rect mask="url(#languages-bar)" x="425.2743622327855" y="0" width="16.000464523527693" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="441.2748267563132" y="0" width="12.229888338947335" height="8" fill="#ec915c"/>
-                    <rect mask="url(#languages-bar)" x="453.50471509526056" y="0" width="6.49528490473941" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="172.60016567384181" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="172.60016567384181" y="0" width="161.34854852659916" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="333.948714200441" y="0" width="32.261472304450045" height="8" fill="#AA6746"/>
+                    <rect mask="url(#languages-bar)" x="366.210186504891" y="0" width="32.12614357587496" height="8" fill="#844FBA"/>
+                    <rect mask="url(#languages-bar)" x="398.336330080766" y="0" width="26.694222124767023" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="425.030552205533" y="0" width="16.112804395229567" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="441.1433566007626" y="0" width="12.315754851441728" height="8" fill="#ec915c"/>
+                    <rect mask="url(#languages-bar)" x="453.4591114522043" y="0" width="6.540888547795685" height="8" fill="#663399"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#00ADD8" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        Go
+                    </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#3178c6" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
@@ -39,9 +45,9 @@
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#00ADD8" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                            <path fill="#AA6746" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
-                        Go
+                        Solidity
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -54,12 +60,6 @@
                             <path fill="#b07219" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
                         Java
-                    </div>
-                    <div class="field center no-wrap language">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#AA6746" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                        </svg>
-                        Solidity
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
